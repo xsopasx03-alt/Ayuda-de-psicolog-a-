@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Refugio · Ayuda y bienestar emocional</title>
+<meta name="description" content="Teléfonos gratuitos de ayuda psicológica, herramientas de respiración y calma, y una biblioteca de salud mental en español.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14122b;--bg2:#1e1b3f;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#f4f1ff;--mu:#b9b4d9;--co:#ff8a72;--am:#ffc971;--mi:#7fe3c9;--vi:#a995ff;--r:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;color:var(--tx);font:16px/1.6 "DM Sans",system-ui,sans-serif;background:radial-gradient(900px 500px at 85% -5%,rgba(169,149,255,.28),transparent 60%),radial-gradient(700px 500px at -10% 25%,rgba(255,138,114,.18),transparent 60%),var(--bg);padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:5;background:rgba(20,18,43,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0)}
+nav .w{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;font-size:.85rem;font-weight:700;padding:7px 14px;border-radius:99px;background:var(--card);border:1px solid var(--bd)}
+.hero{padding:44px 0 26px}
+.tag{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mi)}
+h1{font-size:clamp(2.4rem,9vw,4rem);font-weight:800;margin:10px 0 14px}
+h1 em{font-style:italic;color:var(--co);font-weight:600}
+.lead{font-size:1.1rem;color:var(--mu);max-width:560px}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:99px;background:var(--co);color:#2a0f08}
+.btn.g{background:var(--card);color:var(--tx);border:1px solid var(--bd)}
+.btn.m{background:var(--mi);color:#08261f}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+section{padding:34px 0}
+h2{font-size:2rem;margin-bottom:6px}
+.sub{color:var(--mu);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:20px}
+.sos{border-color:var(--co);background:linear-gradient(135deg,rgba(255,138,114,.18),rgba(255,138,114,.04))}
+select{width:100%;padding:14px;font:inherit;font-weight:500;border-radius:14px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx);margin-bottom:8px}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--bd)}
+.ln b{display:block}.ln small{color:var(--mu)}
+.ln .btn{padding:10px 18px}
+.grid{display:grid;gap:14px}
+@media(min-width:600px){.grid.two{grid-template-columns:1fr 1fr}}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.pills button{font:inherit;font-weight:700;font-size:.85rem;padding:8px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+.pills button.on{background:var(--vi);color:#1b1440;border-color:var(--vi)}
+.orb{width:170px;height:170px;border-radius:50%;margin:20px auto;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Fraunces,serif;font-weight:600;font-size:1.3rem;background:radial-gradient(circle at 35% 30%,var(--mi),#3aa58f);color:#06231d;box-shadow:0 0 60px rgba(127,227,201,.35);transition:transform 1s linear}
+.c{text-align:center}
+.step{display:flex;align-items:center;gap:12px;padding:11px 14px;margin-bottom:8px;border-radius:14px;background:var(--bg2);border:1px solid var(--bd);cursor:pointer;user-select:none}
+.step i{width:24px;height:24px;border-radius:50%;border:2px solid var(--mu);flex:none;display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.step.ok{opacity:.65}.step.ok i{background:var(--mi);border-color:var(--mi);color:#06231d}
+.moods{display:flex;justify-content:space-between;gap:6px;margin:10px 0}
+.moods button{flex:1;font-size:1.9rem;padding:10px 0;border-radius:16px;border:1px solid var(--bd);background:var(--bg2);cursor:pointer}
+.moods button.on{border-color:var(--am);background:rgba(255,201,113,.18)}
+#mood-out{margin-top:6px;color:var(--mu)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";color:var(--am);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details div{padding:0 0 16px;color:var(--mu)}
+details b{color:var(--tx)}
+ul{margin:6px 0 0;padding-left:20px}
+.myth{border-left:4px solid var(--am);padding:6px 0 6px 14px;margin:14px 0}
+.myth b{color:var(--am)}
+footer{padding:30px 0 50px;color:var(--mu);font-size:.85rem;border-top:1px solid var(--bd)}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a href="#ayuda">📞 Ayuda ya</a><a href="#herramientas">🌿 Herramientas</a><a href="#biblioteca">📚 Biblioteca</a><a href="#apoyar">🤝 Apoyar a otros</a><a href="#mitos">💡 Mitos</a>
+</div></nav>
+
+<header class="w hero">
+<span class="tag">Refugio · Salud mental</span>
+<h1>Respira. <em>Aquí hay apoyo</em> para ti.</h1>
+<p class="lead">Teléfonos gratuitos, herramientas para calmarte en minutos y una biblioteca para entender lo que sientes. Pedir ayuda no es debilidad: es cuidarte.</p>
+<div class="row"><a class="btn" href="#ayuda">Necesito hablar con alguien</a><a class="btn g" href="#herramientas">Quiero calmarme ahora</a></div>
+</header>
+
+<main class="w">
+<section id="ayuda">
+<div class="card sos" style="margin-bottom:16px">
+<h3>🚨 ¿Hay peligro inmediato?</h3>
+<p class="sub" style="margin:8px 0 14px">Si tú o alguien está en riesgo ahora mismo, llama a emergencias. No esperes ni lo enfrentes a solas.</p>
+<a class="btn" id="emer" href="tel:112">Llamar a emergencias</a>
+</div>
+<h2>Líneas de ayuda gratuitas</h2>
+<p class="sub">Elige tu país. Te atiende una persona capacitada, sin juicios.</p>
+<div class="card">
+<select id="pais" aria-label="Elige tu país"></select>
+<div id="lineas"></div>
+<p class="sub" style="font-size:.85rem;margin:12px 0 0">Los números pueden cambiar. Si uno no responde, confirma en el sitio oficial de salud de tu país.</p>
+</div>
+</section>
+
+<section id="herramientas">
+<h2>Herramientas de bienestar</h2>
+<p class="sub">Pequeños ejercicios que puedes hacer ahora mismo.</p>
+<div class="grid">
+
+<div class="card c">
+<h3>🌬️ Respiración guiada</h3>
+<p class="sub" id="pdesc" style="margin:8px 0 12px">Inhala 4 s, sostén 4 s, exhala 6 s.</p>
+<div class="pills" style="justify-content:center" id="pills"></div>
+<div class="orb" id="orb">Listo/a</div>
+<div class="row" style="justify-content:center"><button class="btn m" id="go">Empezar</button></div>
+<p class="sub" id="cnt" style="margin:12px 0 0"></p>
+</div>
+
+<div class="card">
+<h3>🧭 Anclaje 5-4-3-2-1</h3>
+<p class="sub" style="margin:8px 0 14px">Toca cada paso cuando lo completes. Te devuelve al presente.</p>
+<div id="steps"></div>
+<button class="btn g" id="reset" style="margin-top:4px">Reiniciar</button>
+</div>
+
+<div class="card">
+<h3>🌤️ ¿Cómo te sientes hoy?</h3>
+<div class="moods" id="moods"></div>
+<p id="mood-out">Elige una carita y te sugiero algo para este momento.</p>
+</div>
+
+</div>
+</section>
+
+<section id="biblioteca">
+<h2>Biblioteca de salud mental</h2>
+<p class="sub">Información básica para entenderte mejor. No sustituye a un profesional.</p>
+
+<details><summary>Ansiedad</summary><div>
+Es la respuesta natural del cuerpo ante una amenaza. Se vuelve un problema cuando es intensa, constante o te impide hacer tu vida.
+<ul><li>Señales: preocupación excesiva, tensión, corazón acelerado, insomnio</li><li>Ayuda: respiración lenta, moverte, reducir cafeína, hablar con un profesional</li></ul></div></details>
+
+<details><summary>Depresión</summary><div>
+No es tristeza pasajera ni falta de ganas. Es una condición de salud que afecta el ánimo, la energía y los pensamientos.
+<ul><li>Señales: tristeza o vacío por semanas, pérdida de interés, cambios de sueño o apetito, cansancio</li><li>Ayuda: tiene tratamiento eficaz. Consulta a un psicólogo o médico</li></ul></div></details>
+
+<details><summary>Estrés y agotamiento</summary><div>
+El estrés prolongado desgasta cuerpo y mente.
+<ul><li>Señales: irritabilidad, dolores de cabeza, cansancio constante, dificultad para concentrarte</li><li>Ayuda: pausas reales, límites, dormir, pedir apoyo, priorizar lo urgente</li></ul></div></details>
+
+<details><summary>Ataque de pánico</summary><div>
+Una oleada intensa de miedo con palpitaciones, falta de aire o mareo. Es muy angustiante, pero pasa, normalmente en minutos.
+<ul><li>Recuerda: no es peligroso y terminará</li><li>Haz: respiración lenta, anclaje 5-4-3-2-1, apoyarte en algo firme</li></ul></div></details>
+
+<details><summary>Duelo y pérdidas</summary><div>
+Es la reacción a una pérdida y no sigue un orden ni un tiempo fijo. Llorar, enojarte o sentir vacío es normal.
+<ul><li>Ayuda: hablar de lo que sientes, rutinas simples, rituales de despedida, grupos de apoyo</li><li>Busca ayuda si el dolor te impide funcionar por mucho tiempo</li></ul></div></details>
+
+<details><summary>Dormir mejor</summary><div>
+<ul><li>Acuéstate y levántate a horas parecidas</li><li>Evita pantallas y cafeína por la noche</li><li>Mantén el cuarto oscuro y fresco</li><li>Si pasan semanas sin dormir bien, consulta</li></ul></div></details>
+
+<details><summary>Pensamientos de hacerme daño</summary><div>
+<b>Si los tienes, no estás solo/a y no eres una carga.</b> Son síntomas de un dolor muy grande, y ese dolor puede disminuir con apoyo.
+<ul><li>Llama ahora a una línea de ayuda de arriba o a emergencias</li><li>Avisa a una persona de confianza y no te quedes a solas</li><li>Aleja lo que podría hacerte daño</li></ul></div></details>
+</section>
+
+<section id="apoyar">
+<h2>Cómo apoyar a alguien</h2>
+<p class="sub">Tu presencia importa más de lo que crees.</p>
+<div class="grid two">
+<div class="card"><h3 style="font-size:1.2rem;color:var(--mi)">Sí</h3>
+<ul><li>Escucha sin juzgar</li><li>Pregunta con cariño cómo está</li><li>Acompáñala a buscar ayuda profesional</li><li>Mantén el contacto</li></ul></div>
+<div class="card"><h3 style="font-size:1.2rem;color:var(--co)">Mejor evitar</h3>
+<ul><li>“Échale ganas” o “otros están peor”</li><li>Minimizar lo que siente</li><li>Prometer guardar en secreto un riesgo de vida</li><li>Dejarla sola si hay peligro</li></ul></div>
+</div>
+</section>
+
+<section id="mitos">
+<h2>Mitos y verdades</h2>
+<div class="myth"><b>Mito:</b> “Ir al psicólogo es para gente débil o loca.”<br>Es para cualquiera que quiera sentirse mejor. Pedir ayuda requiere valentía.</div>
+<div class="myth"><b>Mito:</b> “Hablar de suicidio lo provoca.”<br>Preguntar con respeto puede aliviar y abrir la puerta a recibir ayuda.</div>
+<div class="myth"><b>Mito:</b> “Si lo intentara de verdad, se le pasaría.”<br>La depresión y la ansiedad no dependen de la fuerza de voluntad. Tienen tratamiento.</div>
+</section>
+</main>
+
+<footer><div class="w">Esta página es informativa y no sustituye la atención de un profesional de salud mental. En caso de emergencia, llama a los servicios de tu país.</div></footer>
+
+<script>
+var D={
+"España":{e:"112",l:[["024","Línea de atención a la conducta suicida","24 h, gratuita"],["717003717","Teléfono de la Esperanza","Apoyo emocional"]]},
+"México":{e:"911",l:[["8009112000","Línea de la Vida","24 h, gratuita"],["5552598121","SAPTEL","Apoyo en crisis emocional"]]},
+"Argentina":{e:"911",l:[["135","Centro de Asistencia al Suicida","Gratuita desde CABA y GBA"],["141","SEDRONAR","Consumo de sustancias"]]},
+"Colombia":{e:"123",l:[["106","Línea 106 (Bogotá)","Salud mental, gratuita"],["192","Línea 192, opción 4","Salud mental nacional"]]},
+"Chile":{e:"133",l:[["*4141","Prevención del suicidio (MINSAL)","Desde celular, gratuita"],["6003607777","Salud Responde","Orientación en salud"]]},
+"Perú":{e:"105",l:[["113","Línea 113, opción 5","Salud mental (MINSA)"],["100","Línea 100","Violencia familiar y sexual"]]},
+"Ecuador":{e:"911",l:[["171","Línea 171, opción 6","Salud mental"]]},
+"Estados Unidos":{e:"911",l:[["988","Línea 988 (marca 2 para español)","Crisis y suicidio, 24 h"]]}
+};
+var s=document.getElementById("pais"),o="";
+for(var k in D)o+="<option>"+k+"</option>";
+s.innerHTML=o;
+function show(){var d=D[s.value],h="";
+d.l.forEach(function(x){h+='<div class="ln"><div><b>'+x[1]+'</b><small>'+x[0]+' · '+x[2]+'</small></div><a class="btn" href="tel:'+x[0]+'">Llamar</a></div>'});
+document.getElementById("lineas").innerHTML=h;
+var e=document.getElementById("emer");e.href="tel:"+d.e;e.textContent="Llamar a emergencias ("+d.e+")"}
+s.onchange=show;show();
+
+var P={"Calmante":[["Inhala",4],["Exhala",6]],"Caja":[["Inhala",4],["Sostén",4],["Exhala",4],["Sostén",4]],"4-7-8":[["Inhala",4],["Sostén",7],["Exhala",8]]};
+var DS={"Calmante":"Inhala 4 s, exhala 6 s. Ideal para bajar la ansiedad.","Caja":"4 s inhalar, sostener, exhalar y sostener. Da enfoque.","4-7-8":"Inhala 4 s, sostén 7 s, exhala 8 s. Ayuda a dormir."};
+var cur="Calmante",on=false,tm=null,orb=document.getElementById("orb"),go=document.getElementById("go"),cnt=document.getElementById("cnt"),ci=0,cycles=0;
+var pl=document.getElementById("pills");
+Object.keys(P).forEach(function(n){var b=document.createElement("button");b.textContent=n;if(n==cur)b.className="on";
+b.onclick=function(){stop();cur=n;[].forEach.call(pl.children,function(x){x.className=""});b.className="on";document.getElementById("pdesc").textContent=DS[n]};pl.appendChild(b)});
+function run(){if(!on)return;var st=P[cur][ci%P[cur].length],n=st[1];
+orb.textContent=st[0]+" · "+n;
+orb.style.transitionDuration=n+"s";
+orb.style.transform=st[0]=="Inhala"?"scale(1.35)":st[0]=="Exhala"?"scale(.85)":orb.style.transform;
+ci++;if(ci%P[cur].length==0){cycles++;cnt.textContent="Ciclos completados: "+cycles}
+tm=setTimeout(run,n*1000)}
+function stop(){on=false;clearTimeout(tm);ci=0;cycles=0;orb.textContent="Listo/a";orb.style.transitionDuration="1s";orb.style.transform="scale(1)";go.textContent="Empezar";cnt.textContent=""}
+go.onclick=function(){if(on){stop()}else{on=true;go.textContent="Detener";run()}};
+
+var ST=["5 cosas que ves","4 cosas que puedes tocar","3 sonidos que oyes","2 olores que percibes","1 cosa que puedes saborear"];
+var sd=document.getElementById("steps");
+function mk(){sd.innerHTML="";ST.forEach(function(t){var d=document.createElement("div");d.className="step";d.innerHTML="<i></i><span>"+t+"</span>";
+d.onclick=function(){d.classList.toggle("ok");d.firstChild.textContent=d.classList.contains("ok")?"✓":""};sd.appendChild(d)})}
+mk();document.getElementById("reset").onclick=mk;
+
+var M=[["😞","Muy mal. Respira despacio y considera hablar ahora con alguien de confianza o con una línea de ayuda."],["😟","Estás cargando mucho. Prueba la respiración guiada y bebe algo de agua."],["😐","Un día regular. Una caminata corta o escribir lo que sientes puede ayudar."],["🙂","Bien. Aprovecha para descansar y mantener tus hábitos."],["😄","¡Qué bueno! Comparte ese ánimo con alguien."]];
+var md=document.getElementById("moods"),mo=document.getElementById("mood-out");
+M.forEach(function(m){var b=document.createElement("button");b.textContent=m[0];b.setAttribute("aria-label","Estado de ánimo");
+b.onclick=function(){[].forEach.call(md.children,function(x){x.className=""});b.className="on";mo.textContent=m[1]};md.appendChild(b)});
+</script>
+</body>
+</html>
